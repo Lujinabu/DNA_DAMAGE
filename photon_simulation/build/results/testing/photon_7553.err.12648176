@@ -1,0 +1,9 @@
+cpu-bind=MASK - bp1-compute019, task  0  0 [3626657]: mask 0x1000000100000 set
+
+real	439m31.182s
+user	438m3.878s
+sys	0m0.094s
+
+real	0m7.519s
+user	0m3.910s
+sys	0m0.202s
