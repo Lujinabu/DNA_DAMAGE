@@ -543,8 +543,6 @@ def runClustering(filename: str, outputFilename: str, fEMinDamage: float, fEMaxD
       "alphaRn221": 119,
       "alphaPo217": 120,
       "alphaAc225": 121,
-      "alphaRa225": 122,
-      "alphaRa225": 123,
       "alphaFr221": 124,
       
 

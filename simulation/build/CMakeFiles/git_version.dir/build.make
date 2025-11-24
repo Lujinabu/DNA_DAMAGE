@@ -53,10 +53,10 @@ RM = /software/spack/linux-rocky8-broadwell/gcc-12.3.0/cmake-3.27.9-s6cv/bin/cma
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation
+CMAKE_SOURCE_DIR = /user/work/ms23570/DaRT_RBE/DNA_damage/simulation
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build
+CMAKE_BINARY_DIR = /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/git_version.dir/depend.make
@@ -72,16 +72,16 @@ include CMakeFiles/git_version.dir/flags.make
 CMakeFiles/git_version.dir/generated/git_version.cpp.o: CMakeFiles/git_version.dir/flags.make
 CMakeFiles/git_version.dir/generated/git_version.cpp.o: generated/git_version.cpp
 CMakeFiles/git_version.dir/generated/git_version.cpp.o: CMakeFiles/git_version.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/git_version.dir/generated/git_version.cpp.o"
-	/software/spack/linux-rocky8-broadwell/gcc-12.3.0/gcc-12.3.0-sknc/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/git_version.dir/generated/git_version.cpp.o -MF CMakeFiles/git_version.dir/generated/git_version.cpp.o.d -o CMakeFiles/git_version.dir/generated/git_version.cpp.o -c /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build/generated/git_version.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/git_version.dir/generated/git_version.cpp.o"
+	/software/spack/linux-rocky8-broadwell/gcc-12.3.0/gcc-12.3.0-sknc/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/git_version.dir/generated/git_version.cpp.o -MF CMakeFiles/git_version.dir/generated/git_version.cpp.o.d -o CMakeFiles/git_version.dir/generated/git_version.cpp.o -c /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build/generated/git_version.cpp
 
 CMakeFiles/git_version.dir/generated/git_version.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/git_version.dir/generated/git_version.cpp.i"
-	/software/spack/linux-rocky8-broadwell/gcc-12.3.0/gcc-12.3.0-sknc/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build/generated/git_version.cpp > CMakeFiles/git_version.dir/generated/git_version.cpp.i
+	/software/spack/linux-rocky8-broadwell/gcc-12.3.0/gcc-12.3.0-sknc/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build/generated/git_version.cpp > CMakeFiles/git_version.dir/generated/git_version.cpp.i
 
 CMakeFiles/git_version.dir/generated/git_version.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/git_version.dir/generated/git_version.cpp.s"
-	/software/spack/linux-rocky8-broadwell/gcc-12.3.0/gcc-12.3.0-sknc/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build/generated/git_version.cpp -o CMakeFiles/git_version.dir/generated/git_version.cpp.s
+	/software/spack/linux-rocky8-broadwell/gcc-12.3.0/gcc-12.3.0-sknc/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build/generated/git_version.cpp -o CMakeFiles/git_version.dir/generated/git_version.cpp.s
 
 # Object files for target git_version
 git_version_OBJECTS = \
@@ -93,7 +93,7 @@ git_version_EXTERNAL_OBJECTS =
 libgit_version.a: CMakeFiles/git_version.dir/generated/git_version.cpp.o
 libgit_version.a: CMakeFiles/git_version.dir/build.make
 libgit_version.a: CMakeFiles/git_version.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libgit_version.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libgit_version.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/git_version.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/git_version.dir/link.txt --verbose=$(VERBOSE)
 
@@ -106,6 +106,6 @@ CMakeFiles/git_version.dir/clean:
 .PHONY : CMakeFiles/git_version.dir/clean
 
 CMakeFiles/git_version.dir/depend:
-	cd /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build/CMakeFiles/git_version.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /user/work/ms23570/DaRT_RBE/DNA_damage/simulation /user/work/ms23570/DaRT_RBE/DNA_damage/simulation /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build/CMakeFiles/git_version.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/git_version.dir/depend
 

@@ -53,10 +53,10 @@ RM = /software/spack/linux-rocky8-broadwell/gcc-12.3.0/cmake-3.27.9-s6cv/bin/cma
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation
+CMAKE_SOURCE_DIR = /user/work/ms23570/DaRT_RBE/DNA_damage/simulation
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build
+CMAKE_BINARY_DIR = /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build
 
 # Utility rule file for AlwaysCheckGit.
 
@@ -67,7 +67,7 @@ include CMakeFiles/AlwaysCheckGit.dir/compiler_depend.make
 include CMakeFiles/AlwaysCheckGit.dir/progress.make
 
 CMakeFiles/AlwaysCheckGit:
-	/software/spack/linux-rocky8-broadwell/gcc-12.3.0/cmake-3.27.9-s6cv/bin/cmake -DRUN_CHECK_GIT_VERSION=1 -Dpre_configure_dir=/user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/cmake -Dpost_configure_file=/user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build/generated -DGIT_HASH_CACHE= -P /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/cmake/CheckGit.cmake
+	/software/spack/linux-rocky8-broadwell/gcc-12.3.0/cmake-3.27.9-s6cv/bin/cmake -DRUN_CHECK_GIT_VERSION=1 -Dpre_configure_dir=/user/work/ms23570/DaRT_RBE/DNA_damage/simulation/cmake -Dpost_configure_file=/user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build/generated -DGIT_HASH_CACHE= -P /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/cmake/CheckGit.cmake
 
 AlwaysCheckGit: CMakeFiles/AlwaysCheckGit
 AlwaysCheckGit: CMakeFiles/AlwaysCheckGit.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/AlwaysCheckGit.dir/clean:
 .PHONY : CMakeFiles/AlwaysCheckGit.dir/clean
 
 CMakeFiles/AlwaysCheckGit.dir/depend:
-	cd /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build/CMakeFiles/AlwaysCheckGit.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /user/work/ms23570/DaRT_RBE/DNA_damage/simulation /user/work/ms23570/DaRT_RBE/DNA_damage/simulation /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build/CMakeFiles/AlwaysCheckGit.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/AlwaysCheckGit.dir/depend
 

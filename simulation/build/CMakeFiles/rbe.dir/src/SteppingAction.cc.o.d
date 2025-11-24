@@ -1,7 +1,7 @@
 CMakeFiles/rbe.dir/src/SteppingAction.cc.o: \
- /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/src/SteppingAction.cc \
+ /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/src/SteppingAction.cc \
  /usr/include/stdc-predef.h \
- /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/include/SteppingAction.hh \
+ /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/include/SteppingAction.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4UserSteppingAction.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4String.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4Types.hh \
@@ -673,14 +673,14 @@ CMakeFiles/rbe.dir/src/SteppingAction.cc.o: \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4memory.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4ITNavigator2.icc \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4DNATransformElectronModel.hh \
- /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/include/DetectorConstruction.hh \
+ /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/include/DetectorConstruction.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4VUserDetectorConstruction.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4RotationMatrix.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4KDTree.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4KDTreeResult.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4KDTree.icc \
- /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/include/CommandLineParser.hh \
- /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/include/EventAction.hh \
+ /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/include/CommandLineParser.hh \
+ /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/include/EventAction.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4UserEventAction.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4ThreeVector.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4RunManager.hh \
@@ -688,7 +688,7 @@ CMakeFiles/rbe.dir/src/SteppingAction.cc.o: \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4Event.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4EventManager.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4RunManagerKernel.hh \
- /user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/include/PrimaryGeneratorAction.hh \
+ /user/work/ms23570/DaRT_RBE/DNA_damage/simulation/include/PrimaryGeneratorAction.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4VUserPrimaryGeneratorAction.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4SingleParticleSource.hh \
  /software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4/G4VPrimaryGenerator.hh \

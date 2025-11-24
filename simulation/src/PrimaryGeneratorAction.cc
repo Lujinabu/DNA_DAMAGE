@@ -83,9 +83,9 @@ void PrimaryGeneratorAction::GeneratePrimaries(G4Event *anEvent)
 
     std::ifstream ps_file (fPS_data, std::ifstream::binary);
 
-    ps_file.seekg(eventNum*16*8, ps_file.beg); // find position of event data. 15 doubles which are each 8 bytes
+    ps_file.seekg(eventNum*12*8, ps_file.beg); // find position of event data. 12 doubles which are each 8 bytes
 
-    double line[16]; // change it to 16 it depend on the coulam in the bin file that used as output 
+    double line[12];
 
     ps_file.read((char *)&line, sizeof line);
 
@@ -104,7 +104,8 @@ void PrimaryGeneratorAction::GeneratePrimaries(G4Event *anEvent)
     part1_particleSource = line[11];
 
     G4ParticleTable *particleTable = G4ParticleTable::GetParticleTable();
-    G4ParticleDefinition *particle;
+    // G4ParticleDefinition *particle;
+    G4ParticleDefinition *particle = nullptr;  // <-- مهم جداً
 
     if (primaryParticle == 1)
     {
@@ -156,11 +157,143 @@ void PrimaryGeneratorAction::GeneratePrimaries(G4Event *anEvent)
       particle = G4IonTable::GetIonTable()->GetIon(82, 208, 0);
       primaryName = "Pb208";
     }
-    if (primaryParticle == 11)
+    
+    else if (primaryParticle == 11)
     {
       particle = particleTable->FindParticle("e+");
       primaryName = "e+";
     }
+    // بعد آخر else-if موجود (حتى e+)
+    else if (primaryParticle == 16) 
+    { // Ra226 (لو احتجتيه كمُدخل)
+      particle = G4IonTable::GetIonTable()->GetIon(88, 226, 0);
+      primaryName = "Ra226";
+    }
+    else if (primaryParticle == 17) 
+    { // Rn222
+      particle = G4IonTable::GetIonTable()->GetIon(86, 222, 0);
+      primaryName = "Rn222";
+    }
+    else if (primaryParticle == 18) 
+    { // Po218
+      particle = G4IonTable::GetIonTable()->GetIon(84, 218, 0);
+      primaryName = "Po218";
+    }
+    else if (primaryParticle == 19) 
+    { // Pb214
+      particle = G4IonTable::GetIonTable()->GetIon(82, 214, 0);
+      primaryName = "Pb214";
+    }
+    else if (primaryParticle == 20) 
+    { // Bi214
+      particle = G4IonTable::GetIonTable()->GetIon(83, 214, 0);
+      primaryName = "Bi214";
+    }
+    else if (primaryParticle == 21) 
+    { // Po214
+      particle = G4IonTable::GetIonTable()->GetIon(84, 214, 0);
+      primaryName = "Po214";
+    }
+    else if (primaryParticle == 22) 
+    { // Pb210
+      particle = G4IonTable::GetIonTable()->GetIon(82, 210, 0);
+      primaryName = "Pb210";
+    }
+    else if (primaryParticle == 23) 
+    { // Bi210
+      particle = G4IonTable::GetIonTable()->GetIon(83, 210, 0);
+      primaryName = "Bi210";
+    }
+    else if (primaryParticle == 24) 
+    { // Po210
+      particle = G4IonTable::GetIonTable()->GetIon(84, 210, 0);
+      primaryName = "Po210";
+    }
+    else if (primaryParticle == 25) 
+    { // Pb206
+      particle = G4IonTable::GetIonTable()->GetIon(82, 206, 0);
+      primaryName = "Pb206";
+    }
+      // ... بعد آخر else-if لديك
+    else if (primaryParticle == 26) 
+    { // Tl210
+      particle = G4IonTable::GetIonTable()->GetIon(81, 210, 0);
+      primaryName = "Tl210";
+    }
+    else if (primaryParticle == 27) 
+    { // Tl208
+      particle = G4IonTable::GetIonTable()->GetIon(81, 208, 0);
+      primaryName = "Tl208";
+    }
+    else if (primaryParticle == 28) 
+    { // Hg206
+      particle = G4IonTable::GetIonTable()->GetIon(80, 206, 0);
+      primaryName = "Hg206";
+    }
+    else if (primaryParticle == 29) 
+    { // At218
+      particle = G4IonTable::GetIonTable()->GetIon(85, 218, 0);
+      primaryName = "At218";
+    }
+    else if (primaryParticle == 30) 
+    { // Rn218
+      particle = G4IonTable::GetIonTable()->GetIon(86, 218, 0);
+      primaryName = "Rn218";
+    }
+    else if (primaryParticle == 31) 
+    { // Co60
+  // ملاحظة: لو هذا المعرّف يُستخدم كمصدر فوتونات/إلكترونات منفصل
+  // فغالبًا لا تحتاجين حقنة أيون Co-60 هنا (يتم عبر -photonPS).
+  // إن أردتِ تمثيله كأيون:
+      particle = G4IonTable::GetIonTable()->GetIon(27, 60, 0);
+      primaryName = "Co60";
+    }
+    else if (primaryParticle == 32) 
+    { // Ra223
+      particle = G4IonTable::GetIonTable()->GetIon(88, 223, 0);
+      primaryName = "Ra223";
+    }
+    else if (primaryParticle == 33) 
+    { // Rn219
+      particle = G4IonTable::GetIonTable()->GetIon(86, 219, 0);
+      primaryName = "Rn219";
+    }
+    else if (primaryParticle == 34) 
+    { // Po215
+      particle = G4IonTable::GetIonTable()->GetIon(84, 215, 0);
+      primaryName = "Po215";
+    }
+    else if (primaryParticle == 35) 
+    { // Pb211
+      particle = G4IonTable::GetIonTable()->GetIon(82, 211, 0);
+      primaryName = "Pb211";
+    }
+    else if (primaryParticle == 36) 
+    { // Bi211
+      particle = G4IonTable::GetIonTable()->GetIon(83, 211, 0);
+      primaryName = "Bi211";
+    }
+    else if (primaryParticle == 37) 
+    { // Tl207
+      particle = G4IonTable::GetIonTable()->GetIon(81, 207, 0);
+      primaryName = "Tl207";
+    }
+
+
+// بدال FatalException، خليه Warning وتجاهل هذا الحدث
+    if (!particle) {
+      static G4int nBadPrimaryWarnings = 0;
+      if (nBadPrimaryWarnings < 50) {  // نطبع أول 50 مرة فقط
+         G4Exception("PrimaryGeneratorAction::GeneratePrimaries",
+                "BadPrimaryID",
+                JustWarning,
+                ("Unknown primaryParticle id: " + std::to_string((int)primaryParticle)).c_str());
+         nBadPrimaryWarnings++;
+  }
+  // تجاهل هذا الحدث: لا نولد vertex، بس نرجع
+  return;
+}
+    
     // G4cout << primaryName << " position = " << G4ThreeVector(positionX, positionY, positionZ) << " momentum = " << G4ThreeVector(momentumX, momentumY, momentumZ) << " energy = " << particleEnergy << "Ra event number = " << part1_EventNum << " copy number = " << part1_CopyNum << " source particle = " << part1_particleSource <<G4endl;
     fParticleGun->SetParticleDefinition(particle);
     fParticleGun->SetParticlePosition(G4ThreeVector(positionX, positionY, positionZ));

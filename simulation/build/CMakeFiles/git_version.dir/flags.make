@@ -4,7 +4,7 @@
 # compile CXX with /software/spack/linux-rocky8-broadwell/gcc-12.3.0/gcc-12.3.0-sknc/bin/g++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/build/generated -I/user/home/ms23570/work/DaRT_RBE/DNA_damage/simulation/include -I/software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4
+CXX_INCLUDES = -I/user/work/ms23570/DaRT_RBE/DNA_damage/simulation/build/generated -I/user/work/ms23570/DaRT_RBE/DNA_damage/simulation/include -I/software/spack/linux-rocky8-broadwell/gcc-12.3.0/geant4-11.1.3-wdly/include/Geant4
 
 CXX_FLAGS = 
 
